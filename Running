@@ -1,0 +1,3 @@
+python train.py
+
+python play_human.py
